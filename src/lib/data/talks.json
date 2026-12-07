@@ -86,5 +86,18 @@
     "venue": "UNamur — Advanced Deep Learning course",
     "date": "",
     "description": ""
+  },
+  {
+    "file": "UNamurDL_26_SLejoly/UNamurDL_26_SLejoly.html",
+    "thumbnail": "UNamurDL_26_SLejoly/UNamurDL_26_SLejoly.thumb.webp",
+    "preview": "UNamurDL_26_SLejoly/UNamurDL_26_SLejoly.preview.mp4",
+    "slide": 1,
+    "slug": "UNamurDL_26_SLejoly",
+    "status": "included",
+    "kind": "Talk",
+    "title": "UNamurDL_26_SLejoly",
+    "venue": "UNamur — Advanced Deep Learning course",
+    "date": "",
+    "description": ""
   }
 ]

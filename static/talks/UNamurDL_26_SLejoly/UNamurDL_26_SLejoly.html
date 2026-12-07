@@ -1,0 +1,1980 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Manim Slides</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@6.0.1/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@6.0.1/dist/theme/black.css">
+
+    <!-- Theme used for syntax highlighting of code -->
+    <!-- <link rel="stylesheet" href="lib/css/zenburn.css"> -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@6.0.1/dist/plugin/highlight/zenburn.css">
+    <!-- <link rel="stylesheet" href="index.css"> -->
+  </head>
+
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s0_68621e5e8cab4965.mp4"
+          data-background-video-muted
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_e848b730c05c4e32.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_83520c2f127408fe.mp4"
+          >
+            <aside class="notes" data-markdown># Une observation
+* Un point est une mesure : un input et un output, chacun avec son unité.
+* Même point, domaines différents : âge/taille, heure/puissance, altitude/température.
+* Une seconde mesure, plus loin dans l'input.
+* On retire les unités : la tâche entière est un ensemble de telles paires.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_f32fe3cafe8c6407.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_9f71df281703a85a.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_16fca538e1776484.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_21114601246e6a25.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_7057db566bca6c5a.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_244ea3e461a5324f.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_8132072e9613b2c5.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_f70d54fc9bbf6bae.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_6123566f9333d355.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_3ebb51b67ec8ed36.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_d8618091a3cd370e.mp4"
+          >
+            <aside class="notes" data-markdown># Plusieurs outputs par tâche
+* Un nouveau dataset : mêmes tâches, deux quantités mesurées sur chacune.
+* Le second output est coûteux, donc observé de façon éparse -- et s'arrête aux deux tiers du domaine.
+* Deux souhaits : interpoler l'output coûteux, et utiliser sa relation avec l'autre pour prévoir là où il n'a jamais été mesuré.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_7e0b1090c1072599.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_12c79329ff6ee8d2.mp4"
+          >
+            <aside class="notes" data-markdown># Reconstruire un terrain à partir de passages
+* Chaque passage est une tâche : une ligne d'observations bruitées et biaisées à travers la carte.
+* Aucun passage ne voit tout le terrain, mais ensemble ils retrouvent la topographie moyenne.
+* La variance a posteriori dit où envoyer le prochain passage.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_f02fc3eac7a9c46e.mp4"
+          >
+            <aside class="notes" data-markdown># Qui suis-je ?
+* Moi, puis les personnes avec qui ce travail est partagé, de gauche à droite.
+* Namur, BIRA-IASB, Paris-Saclay, Toulouse, INRAe.
+* MagmaClustR d'abord ; MIMOSA est ce qu'il est devenu.
+* Ce que MIMOSA apporte, en cinq lignes.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_0c4cdc9ffa79f458.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_d8389bcd83742173.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_3c0bf74a27804f63.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_c8ddc798e8156bb6.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_793050beb3caf14e.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_69646008f51a4cf6.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_7e281fd346ae1c53.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_d7623e0eff5c9663.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s1_fdaad4e0e2df5a01.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_4afd0413a73185e3.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_88027f49a275fd0b.mp4"
+          >
+            <aside class="notes" data-markdown># Des probabilités fixes aux distributions
+* Probabilité fixe avec exemple de la somme de deux dés
+* Probabilité fixe avec un intervalle de gaussienne
+* En proba-stat, on construit la distribution puis on calcule une valeur
+* En ML, on veut apprendre la distribution
+* Loi de Bayes</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_f97121e237f2b70a.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_c1793fc9b2f26acf.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_ffc5e949f5d066c4.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_4dc63d14e3da6bf0.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_113636f9b93f5673.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_fa663b6b3c2683c9.mp4"
+          >
+            <aside class="notes" data-markdown># Inférence sur une gaussienne</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_d6fe43a651ca1d18.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_afb562e9bc11b778.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_9c6bbc060e5ad420.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_75b8a149454201d3.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_3687fff8e3482a37.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_9a60e0733c8876db.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_84395b584154d383.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_0e082ab333c736a8.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_4a1f41c51c9a4472.mp4"
+          >
+            <aside class="notes" data-markdown># Mauvaise hypothèse et modèle génératif</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_00a15820de41c7dd.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_6c8be7a38a5a5eed.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_a1263b3995b7cc2f.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_11631314a905465c.mp4"
+          >
+            <aside class="notes" data-markdown># Le machine learning dans son ensemble
+* Tout repose ici sur le raisonnement inductif.
+* Des observations particulières aux règles générales, en gardant les plus probables.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_2f5009ab22f0963b.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_808fd71650105cc1.mp4"
+          >
+            <aside class="notes" data-markdown># Espace d'hypothèses, apprentissage et incertitude
+* F : toutes les fonctions des inputs vers les outputs ; f* : celle qui a généré les données.
+* Une hypothèse de modèle découpe H, les prédicteurs qu'on peut réellement atteindre.
+* L'apprentissage mène de h_0 à h-hat ; h* est le meilleur que H puisse offrir.
+* Chaque saut est une source d'erreur. Optimisation mise à part, elles s'additionnent en ce qu'on observe.
+* Pétales d'Iris : un mélange sphérique se bloque dans un optimum local, deux composantes sur setosa.
+* Un run plus chanceux atteint h* ; seule une covariance plus riche rapproche h* de f*.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_c8c87ea75075e676.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_09a01b4d034300e5.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_6bd4eef315ed447d.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_5babd66c7a0aa36a.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_a76edc678921942f.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_acef74f2223dafeb.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_c49900bfa3dd5f11.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_5b02fb2b97850ebe.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_a0c6895bfbfb60ff.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_96a767dbb2e331ea.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_b5647344948be298.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_43b942f4c8e82df6.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_b093d4e310a375f5.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_dbee27537cf6c878.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_236bf039d66dc12e.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_22e2a87cc3cbcaa1.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_1ded18ae6b502a83.mp4"
+          >
+            <aside class="notes" data-markdown># La règle de Bayes
+* Paramètres theta, jeu de données D.
+* Posterior, vraisemblance, prior, évidence.
+* L'évidence est constante en theta : on la retire, il reste une proportionnalité.
+* À gauche : pas de prior, les paramètres sont des valeurs fixes que suffisamment de données déterminent.
+* À droite : un prior sur les paramètres, mis à jour point par point en posterior.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_665356caec2cca94.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_e29373d70fd952a5.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_e8ac8e3351181769.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_59ce5f1c98041336.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_b0d6459e68946da9.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_4267ab58b7f5fc74.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_1ead56c8fa2f03eb.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_b9354517ee1d8b6a.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_6e2346d50618f335.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_4e52f658131acd39.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_0bb9f67a70397a70.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_79350029eb7d547f.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_6c97e6310127a863.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_bbc169f55c47c906.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_d9e7451c4c4afab8.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_112d75cd4deec9b6.mp4"
+          >
+            <aside class="notes" data-markdown># Les cinq niveaux
+* Deux étages : les paramètres theta, les hyperparamètres Phi au-dessus.
+* À chaque étage, soit on choisit la meilleure valeur, soit on les garde toutes et on intègre.
+* MAP = MLE + un prior ; MAP-II = type-II MLE + un prior, un étage plus haut.
+* Type-II MLE, c'est du maximum de vraisemblance sur Phi, une fois theta intégré.
+* C'est l'intégrale qui rend un niveau bayésien, pas la maximisation.
+* Full Bayes n'optimise plus rien : pas de forme close, MCMC ou variationnel.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_6b885058364c01e1.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_de0ff1f65cac07af.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_0859cf72837bd318.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_d0f08618e74684cb.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_d97628c4686001d3.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_cd47b6e9d381d1c0.mp4"
+          >
+            <aside class="notes" data-markdown># Mauvais modèle génératif pour des images
+* On peut laisser tourner à l'infini, on n'aura que du bruit
+* Notre modèle génératif fait l'hypothèse que tous les pixels sont indépendants
+* L'indépendance est une notion très rare, particulièrement en ML
+* Tous les modèles de ML peuvent être vus sous le prisme probabiliste
+* Mais pour faire du vrai probabiliste, il faut des techniques d'inférence</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_7aadee4695e8c05d.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_121955eccd10e3d8.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_599ee75a3cac2ae0.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_a9070150ba8d1d35.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_84a6702a1281398e.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_a712fcb7c08d522e.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_42c830d2f7dfd454.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_36ca28fb5a32b9df.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_bd65c491b847d81e.mp4"
+          >
+            <aside class="notes" data-markdown># Un modèle probabiliste peut répondre à plusieurs tâches
+* Classification -> probabilité d'appartenance à une classe
+* Régression -> distribution de probabilité sur les valeurs de sortie
+* Détection d'anomalies -> entropie de la distribution
+* Génération de données -> sampling de la distribution</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_bb0f67c89502661d.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_ebd91e7a934b7385.mp4"
+          >
+            <aside class="notes" data-markdown># Plein de modèles génératifs et techniques d'inférence</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s2_c5f2a53ed9dedec7.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_e83dc471be640328.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_34cf273839abb7cc.mp4"
+          >
+            <aside class="notes" data-markdown># Caractéristiques des données fonctionnelles
+* L'objet d'intérêt est une fonction : définie partout, de dimension infinie.
+* Ce qu'on obtient, c'est une poignée de points, à des inputs qu'on n'a pas choisis, avec des outputs bruités.
+* Deux grilles d'échantillonnage ne coïncident jamais, et aucun échantillon ne fixe la fonction.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_ceb920e217056e6f.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_4f9cbbf420c6a99b.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_728206873b8d9224.mp4"
+          >
+            <aside class="notes" data-markdown># Les GPs à partir des premiers principes
+* Deux mesures d'un nageur : que se passe-t-il entre les deux ?
+* Une moyenne qui va de l'une à l'autre : la prédiction est corrélée aux deux.
+* L'incertitude grandit avec la distance aux points.
+* Plus de points à gauche : la tendance dépend de beaucoup d'entre eux, pas seulement du plus proche.
+* Loin des données, plus rien à quoi se corréler -- seulement la connaissance a priori.
+* La prévision retombe sur la moyenne de tous les nageurs, avec l'incertitude du prior.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_59cd31785488fb36.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_3ae7d7bd93adbfd8.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_2e32df4298c2cd54.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_f137c30b0c8292fb.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_7dd67c52056eb5f0.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_59c760e24b6c11a6.mp4"
+          >
+            <aside class="notes" data-markdown># Conception de kernels
+* C'est dans le kernel que vit la forme du prior.
+* Exponentielle quadratique : infiniment lisse, tout ce qui est à moins d'une length-scale se ressemble.
+* Matérn 5/2, 3/2, 1/2 : la même idée, de plus en plus rugueuse.
+* Linéaire : la covariance grandit avec les inputs eux-mêmes, les échantillons sont des droites.
+* Périodique : la corrélation revient à chaque période.
+* Les kernels s'additionnent et se multiplient, et la somme ou le produit est encore un kernel.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_0bfa6d26012d52f9.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_b610083b3ca4f460.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_1fd671219de96077.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_3afc39373de8df87.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_1ae5b9f851de99b9.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_5c60c69871c16afe.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_39f0c05e74792a0f.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_6fb69101dec5e022.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_9d2fa6529584561c.mp4"
+          >
+            <aside class="notes" data-markdown># Où sont les paramètres ?
+* Demander à la salle : sur quelle ligne du tableau des cinq niveaux est-on ?
+* La prédiction est un modèle linéaire : les poids sont les vecteurs et les matrices.
+* Les fonctions de moyenne et de kernel disent seulement comment remplir ces poids.
+* La constante, la length-scale, la variance et le bruit sont un étage plus haut.
+* Donc : type-II MLE, aussi appelé empirical Bayes.
+* Les poids ne sont jamais optimisés, et il y en a une infinité :
+  les GPs sont des modèles non paramétriques de dimension infinie.
+* Si un processus gaussien est une voiture, la MVN en est le moteur.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_e8742b27c943d716.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_4aa9ed579b2b115e.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_0a7e3a79701a3051.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_8f92222118740b0e.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_75cbffc29b8fa347.mp4"
+          >
+            <aside class="notes" data-markdown># Qu'est-ce que ça peut faire ?
+* CO2 moyen mensuel à Mauna Loa, la plus longue série directe dont on dispose.
+* Tout ce qui précède 2010 est donné au modèle, le reste est mis de côté.
+* On écrit d'abord le kernel : tendance, cycle saisonnier, irrégularités, bruit.
+* Rien d'autre n'est donné au modèle -- pas de détrendage, pas de désaisonnalisation.
+* Le fit passe par les données et la prévision garde le cycle saisonnier.
+* Seize ans plus tard, la vérité est au bord de la bande : la tendance a accéléré.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_360f3c1697311d5f.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_64e100b0a2c10a72.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_cc4331973aaecf86.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_0a5cfdec8f536aba.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_fa07fbea058777f4.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_41f396a51a453422.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_22a7edad86af98b3.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_be9ecaa9f9c501aa.mp4"
+          >
+            <aside class="notes" data-markdown># Retour à l'espace d'hypothèses
+* Même image qu'au chapitre 2 : F, toutes les fonctions ; H, ce que le modèle peut atteindre.
+* Pour les processus gaussiens, H est minuscule -- la plupart des tâches sont loin en dehors.
+* Ce n'est pas qu'on ne peut pas savoir ; c'est que le modèle ne peut pas approcher f*.
+* Mais dans cette petite région, un GP est exactement le bon outil.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_4171449b2a8c86c4.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s3_713fa444e8c2c988.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_33ccc3a6dd56455f.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_f6b17bbd34e7a476.mp4"
+          >
+            <aside class="notes" data-markdown># Le modèle génératif
+* Une observation = une tendance globale, une déviation propre à la tâche et du bruit.
+* Chacun des trois termes a son propre prior : deux GPs et une gaussienne.
+* Le mean process varie plus que les tâches qui s'appuient dessus.
+* Un tirage du mean process, une tâche échantillonnée en 25 inputs, puis du bruit.
+* L'observation, c'est ce qu'on obtient en empilant les trois bandes.
+* Toutes les autres tâches s'appuient sur le même mean process, avec leurs propres inputs.
+* Le prior sur le mean process n'est pas lié à un cluster : on le retire et la même
+  mécanique donne une seconde population d'observations.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_a0e3e53e077d69f3.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_7a02a3ccda9ad981.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_44ee3a3b735c0827.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_9f503420b43af105.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_344746903f65b055.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_55673667ea379047.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_9348e98cf4e7e9ff.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_2b25b23ec602c64a.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_ab36ff300885b1c5.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_73e3842a09307352.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_beaa13d29fe4a4d4.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_ca31408462a03a6b.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_c27e98a18395d720.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_abb8a33aaf6714a5.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_d0b0e55ed32bea87.mp4"
+          >
+            <aside class="notes" data-markdown># Prédiction multi-output
+* Une tâche, quelques points donnés, d'autres cachés (croix).
+* GP seul : bonne interpolation, prévision qui retombe sur le prior.
+* Avec les autres tâches et leur mean process : la prévision suit la tendance commune.
+* Avec un second output corrélé : la bande se resserre encore.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_ac91b0964c496ba5.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_ebcac9b841f85f88.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_2a15e4e60e445b49.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_9a69d4f7303343fa.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s4_c480f083f8c27b17.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_f7973cd1fa4f7208.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_81c756ab17bac147.mp4"
+          >
+            <aside class="notes" data-markdown># Prédiction précoce de l'obésité infantile
+* 1177 enfants de la cohorte GUSTO, de la naissance à 10 ans, une tâche chacun, mesurés à
+  leurs propres dates de visite -- une grille entièrement hétérotopique.
+* La question clinique, c'est la ligne : surpoids à 10 ans (IMC 22.4, selon le sexe dans le fit).
+* Cinq mean-processes. Ils s'accordent sur la petite enfance et le rebond, puis divergent.
+* Une fille, trois ans de mesures : les tirages mettent déjà de la masse au-dessus de la ligne.
+* À droite : tout le test set. Le risque de chaque enfant (bleu = OK à 10 ans, rouge = surpoids),
+  et les cinq scores au seuil de 5% de l'étude.
+* On avance le contexte d'un an à la fois : son éventail monte, son point aussi, et c'est la
+  spécificité qui s'améliore -- le modèle *exclut* le surpoids bien avant de le confirmer.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_46816cab881ff37e.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_27bd309b1e9ffed7.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_bc06ff9601921a28.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_ea70b11ffb3a8c70.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_f4ff4db4e755c5c5.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_eee66dbe4208f4f1.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_211b1426895a148a.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_63699b66b9e6ee84.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_539a5ff9eee57357.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_018a48138dde480e.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_eeafbf01b6faabbc.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_893a973f112d0f03.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_d7c8b2c33c3f19c7.mp4"
+          >
+            <aside class="notes" data-markdown># Clustering de trajectoires autour d'un rond-point
+* Chaque voiture qui traverse le rond-point est une tâche : son x et son y sont deux *canaux*,
+  échantillonnés aux mêmes temps normalisés.
+* En trajectoires, les données dessinent le rond-point. Séparées en composantes, ce sont
+  deux datasets fonctionnels ordinaires -- et les clusters sautent aux yeux.
+* Six mean-processes, un par itinéraire dans le rond-point, fittés sur les deux canaux
+  à la fois.
+* Une voiture vue seulement jusqu'au milieu de son passage : le mélange se répartit sur deux
+  itinéraires, et les échantillons le montrent -- on ne sait pas quelle sortie elle prend.
+* Une autre voiture, dont le capteur y a lâché : x seul fixe le mélange sur un itinéraire.
+* L'itinéraire connu, y suit -- le mean-process du cluster, élargi par la variance de
+  tâche -- et en l'associant au x mesuré, on reconstruit une trajectoire à partir
+  d'un capteur à moitié mort.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_4b10ab482336a1c9.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_0089622b41c3a22c.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_3c307550a4b6ee2e.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_047d44f1fdfa9374.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_c00adbcd062473a9.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_4fe15c67b379d25a.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_901c6e965527e2bf.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_9c270644e7c01afc.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_06c40a56f55715ec.mp4"
+          >
+            <aside class="notes" data-markdown># Une nageuse, deux tailles de bassin
+* 128 nageurs français, 100 m nage libre, une tâche par nageur, une couleur chacun.
+* Deux clusters, qui sont les deux genres -- le modèle sait lequel.
+* Les mêmes nageurs courent aussi en bassin de 50 m : un second output, observé d'autres jours.
+* L'une d'eux : une longue et rapide carrière en 25 m, et aucune course en bassin olympique.
+  Quel serait son temps en 50 m ?
+* Les tirages ne sont pas centrés sur le mean-process de son cluster : sa propre déviation
+  en 25 m se transmet à l'autre bassin via le kernel de tâche.
+* On ajoute quelques-unes de ses vraies courses en 50 m et les tirages s'effondrent dessus.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_e380f04f0292f43e.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_5d884ea9d1bc488e.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_4ad2a593a4dcf8f9.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_ae0a29331307a03c.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_9d7e1896b7ba14cd.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_85b538dec1b0c92f.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_c0ecfd1ff89f2f46.mp4"
+          >
+            <aside class="notes" data-markdown> # SOIR
+	* TODO
+</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_fcc1759546a5eb40.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_f118c026748b8da8.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_e54d0588856c8f98.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_dada20e5db128b9a.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_405c40f055257679.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_31c019aa00ca851f.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_3e487a8b3000347b.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_e87150e31934a5be.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_f0c3eab7cd2566e2.mp4"
+          >
+            <aside class="notes" data-markdown> # Où se situent les profils
+	* Un point par profil : KL en bas à gauche, Wasserstein en bas à droite, vraisemblance en haut
+	* Les deux axes horizontaux vont de leur maximum dans le coin jusqu'à zéro
+	* AM en bleu, PM en rouge
+	* La masse est loin du coin -- c'est à ça que ressemble le « normal »
+	* En l'estompant, il ne reste que les profils qui ont franchi un seuil
+</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_f499c1c37af12194.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_f5f7768cc6246629.mp4"
+          >
+            <aside class="notes" data-markdown> # Retirer les outliers, et recommencer
+	* Retour au fit : les deux nuages, les deux mean processes, les deux bandes prédictives
+	* Les profils signalés par une métrique s'allument -- trente, quinze par cluster
+	* On les retire, on refit, et les mean processes bougent à peine : le fit était déjà robuste
+	* À côté des moyennes publiées, la forme est la même
+	* Enfin, on retire la variance de tâche : il reste notre connaissance du mean process lui-même
+</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_d0d242048c4d39b2.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_be417a41f23388c8.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_b747ae83900fa049.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_ec325290df5e852d.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_64e23631c533cc4d.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_f50da0ed481187af.mp4"
+          >
+            <aside class="notes" data-markdown># Un VAE encode des poses
+* Chaque image est encodée seule, en 32 dimensions regroupées par partie du corps
+  (un encodeur / décodeur par partie).
+* Les reconstructions sont fidèles.
+* Mais le prior N(0, I) ne connaît pas le temps : en tirant les images une par une,
+  le squelette saute d'une pose à l'autre.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_237bfa822ccbaef7.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_00eea1d88e4a9ba1.mp4"
+          data-autoslide="1100.0"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_3cddaaef13604e5c.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_0598962b32602d45.mp4"
+          >
+            <aside class="notes" data-markdown># Un GP-VAE ajoute le temps
+* Une dimension latente k du clip : les moyennes de l'encodeur, avec leur incertitude.
+* Un GP le long du temps sur chaque dimension relie les images du clip.
+* Bonus : on peut décoder à n'importe quel instant, sur une grille plus fine que la vidéo.
+* Les échantillons du prior sont fluides... mais rien ne dit à quoi ressemble un signe :
+  ils dérivent sans signification.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_ab2cc8c92a001f4e.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_ee4f173764f08142.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_213e5f27067dffbd.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_8fbd613dc46ab39f.mp4"
+          data-autoslide="2600.0"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_3dbaff5dbc484e4b.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_bd37c911d304ca0f.mp4"
+          >
+            <aside class="notes" data-markdown># Le MTGP-VAE
+* Exactement le modèle génératif du chapitre multi-tâche, dans l'espace latent :
+  une tâche = un clip, un mean-process = un signe.
+* Chaque signe a une trajectoire moyenne μ_s(t), partagée par tous ses clips ;
+  un clip = cette trajectoire + sa propre déviation lisse e_c(t).
+* μ_s n'est jamais un paramètre : on l'infère à partir des clips du signe.
+* Décoder μ_s montre le signe appris. Tirer une nouvelle déviation génère un nouveau clip.
+* Comparaison : VAE (sauts), GP-VAE (dérive), MTGP-VAE (le signe).</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_4f78fad6f6865950.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_eb6a68b8382f8d1b.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_09ed755cfd0b6888.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_83641ac52e17b601.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_fc61596960569eff.mp4"
+          data-autoslide="2100.0"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_0f7b79570fb11d41.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_a5b19e7f8444d99d.mp4"
+          >
+            <aside class="notes" data-markdown># Dans l'espace latent
+* Chaque dimension latente appartient à une partie du corps (un décodeur par partie).
+* On part du code moyen et on fait varier une seule dimension, de -1 à +1 écart-type :
+  seule la partie correspondante bouge.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_01d155625ee72a84.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_3f4b6047d2b69f61.mp4"
+          data-autoslide="500.0"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_2db124531bc92b6b.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_1e3649500718d8c4.mp4"
+          data-autoslide="500.0"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_1b4bb5fca71a0589.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_be6630c1e01e06cc.mp4"
+          data-autoslide="500.0"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_e1fad9fed462e5c7.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_e0310811ccfd54a9.mp4"
+          >
+            <aside class="notes" data-markdown># Il reconnaît les signes
+* Le prior donne la vraisemblance d'un clip sous la trajectoire de chaque signe ;
+  le signe le plus vraisemblable est la prédiction. Pas de tête de classification.
+* Tableau : précision équilibrée sur les 100 signes du split de test.
+  - Sign-VAE : une pose moyenne par signe, images indépendantes.
+  - Sign-GP-VAE : une pose moyenne par signe + un GP par clip.
+  - Même modèle, prior MTGP ajusté après coup sur le VAE gelé.
+  - MTGP-VAE : le même prior, appris avec le VAE. Le meilleur des modèles génératifs.
+  - ResNet18 fine-tuné : top-1 comparable, ~10x plus de paramètres.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_79e1ba111fe555a5.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_48c9fdb4b879caf7.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_dcd1efad0f5aa797.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_dc468ab37e4bc36d.mp4"
+          >
+            <aside class="notes" data-markdown># Il repère et corrige les erreurs de tracking
+* Pour chaque image : sa vraisemblance sachant les autres images du clip et le signe
+  (leave-one-out, sous le prior MTGP).
+* Une image ressort : MediaPipe y place la main droite sur le poignet gauche.
+* Correction : on ne garde que les dimensions de la main droite, qu'on re-tire sachant
+  toutes les autres images -- une prédiction GP, comme au chapitre précédent.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_9e835efee8724e60.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_20535de57d6fc7b8.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_ab8e5a305f1ee057.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_f61d21641866531f.mp4"
+          >
+            <aside class="notes" data-markdown># Vrai ou généré ?
+* 9 clips de « comprendre » : 6 vrais (test LSFB-ISOL), 3 générés par le MTGP-VAE
+  (μ_s tiré de sa postérieure, une nouvelle déviation e_c tirée du GP).
+* Faire voter la salle avant de révéler.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_bd2b89f47a4d6086.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_df36fddfbc65aa9b.mp4"
+          data-autoslide="2100.0"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_35fe9c6bc00eb51b.mp4"
+          data-background-video-loop
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s5_1b2bda624a707e5f.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s6_62859f05088f75f9.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s6_8c5eee631a26fefd.mp4"
+          >
+            <aside class="notes" data-markdown># À retenir
+* Le ML, c'est comprendre les liens entre des variables.
+* Les probabilités, c'est bon, mangez-en.
+* Pas aussi flexible qu'un NN, mais quand un modèle probabiliste marche il peut tout faire.
+* MIMOSA pour le package, mon site pour les slides.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s6_35e202202d0f7d3c.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s6_611defec42ed00de.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s6_3fc508a264e51dd7.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s6_699abd29ec9e684b.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="#ecebe4"
+          data-background-video="UNamurDL_26_SLejoly_assets/s7_5c78baa32318cb60.mp4"
+          >
+        </section>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@6.0.1/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@6.0.1/dist/plugin/notes.js"></script>
+
+    <!-- To include plugins, see: https://revealjs.com/plugins/ -->
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@6.0.1/dist/plugin/markdown.js"></script>
+
+    <!-- <script src="index.js"></script> -->
+    <script>
+      Reveal.initialize({
+        /// The list of RevealJS plugins.
+        plugins: [ RevealMarkdown, RevealNotes ],
+        // The "normal" size of the presentation, aspect ratio will
+        // be preserved when the presentation is scaled to fit different
+        // resolutions. Can be specified using percentage units.
+        width: '100%',
+        height: '100%',
+        // Factor of the display size that should remain empty around
+        // the content
+        margin: 0.04,
+        // Bounds for smallest/largest possible scale to apply to content
+        minScale: 0.2,
+        maxScale: 2.0,
+        // Display presentation control arrows
+        controls: false,
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: true,
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'bottom-right',
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+        // Display a presentation progress bar
+        progress: false,
+        // Display the page number of the current slide
+        // - true:    Show slide number
+        // - false:   Hide slide number
+        //
+        // Can optionally be set as a string that specifies the number formatting:
+        // - "h.v":   Horizontal . vertical slide number (default)
+        // - "h/v":   Horizontal / vertical slide number
+        // - "c":   Flattened slide number
+        // - "c/t":   Flattened slide number / total slides
+        //
+        // Alternatively, you can provide a function that returns the slide
+        // number for the current slide. The function should take in a slide
+        // object and return an array with one string [slideNumber] or
+        // three strings [n1,delimiter,n2]. See #formatSlideNumber().
+        slideNumber: false,
+        // Can be used to limit the contexts in which the slide number appears
+        // - "all":      Always show the slide number
+        // - "print":    Only when printing to PDF
+        // - "speaker":  Only in the speaker view
+        showSlideNumber: 'all',
+        // Use 1 based indexing for # links to match slide number (default is zero
+        // based)
+        hashOneBasedIndex: false,
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: false,
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: false,
+        // Enable support for jump-to-slide navigation shortcuts
+        jumpToSlide: true,
+        // Push each slide change to the browser history.  Implies `hash: true`
+        history: false,
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+        // Optional function that blocks keyboard events when retuning false
+        //
+        // If you set this to 'focused', we will only capture keyboard events
+        // for embedded decks when they are in focus
+        keyboardCondition: null,
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+        // Enable the slide overview mode
+        overview: true,
+        // Vertical centering of slides
+        center: true,
+        // Enables touch navigation on devices with touch input
+        touch: true,
+        // Loop the presentation
+        loop: false,
+        // Change the presentation direction to be RTL
+        rtl: false,
+        // Changes the behavior of our navigation directions.
+        //
+        // "default"
+        // Left/right arrow keys step between horizontal slides, up/down
+        // arrow keys step between vertical slides. Space key steps through
+        // all slides (both horizontal and vertical).
+        //
+        // "linear"
+        // Removes the up/down arrows. Left/right arrows step through all
+        // slides (both horizontal and vertical).
+        //
+        // "grid"
+        // When this is enabled, stepping left/right from a vertical stack
+        // to an adjacent vertical stack will land you at the same vertical
+        // index.
+        //
+        // Consider a deck with six slides ordered in two vertical stacks:
+        // 1.1    2.1
+        // 1.2    2.2
+        // 1.3    2.3
+        //
+        // If you're on slide 1.3 and navigate right, you will normally move
+        // from 1.3 -> 2.1. If "grid" is used, the same navigation takes you
+        // from 1.3 -> 2.3.
+        navigationMode: 'default',
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+        // Turns fragments on and off globally
+        fragments: true,
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: true,
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+        // Flags if we should show a help overlay when the question-mark
+        // key is pressed
+        help: true,
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+        // Global override for autolaying embedded media (video/audio/iframe)
+        // - null:   Media will only autoplay if data-autoplay is present
+        // - true:   All media will autoplay, regardless of individual setting
+        // - false:  No media will autoplay, regardless of individual setting
+        autoPlayMedia: null,
+        // Global override for preloading lazy-loaded iframes
+        // - null:   Iframes with data-src AND data-preload will be loaded when within
+        //           the viewDistance, iframes with only data-src will be loaded when visible
+        // - true:   All iframes with data-src will be loaded when within the viewDistance
+        // - false:  All iframes with data-src will be loaded only when visible
+        preloadIframes: null,
+        // Can be used to globally disable auto-animation
+        autoAnimate: true,
+        // Optionally provide a custom element matcher that will be
+        // used to dictate which elements we can animate between.
+        autoAnimateMatcher: null,
+        // Default settings for our auto-animate transitions, can be
+        // overridden per-slide or per-element via data arguments
+        autoAnimateEasing: 'ease',
+        autoAnimateDuration: 1.0,
+        autoAnimateUnmatched: true,
+        // CSS properties that can be auto-animated. Position & scale
+        // is matched separately so there's no need to include styles
+        // like top/right/bottom/left, width/height or margin.
+        autoAnimateStyles: ['opacity', 'color', 'background-color', 'padding', 'font-size', 'line-height', 'letter-spacing', 'border-width', 'border-color', 'border-radius', 'outline', 'outline-offset'],
+        // Controls automatic progression to the next slide
+        // - 0:      Auto-sliding only happens if the data-autoslide HTML attribute
+        //           is present on the current slide or fragment
+        // - 1+:     All slides will progress automatically at the given interval
+        // - false:  No auto-sliding, even if data-autoslide is present
+        autoSlide: 0,
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+        // Use this method for navigation when auto-sliding (defaults to navigateNext)
+        autoSlideMethod: null,
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+        // Opens links in an iframe preview overlay
+        // Add `data-preview-link` and `data-preview-link="false"` to customize each link
+        // individually
+        previewLinks: false,
+        // Exposes the reveal.js API through window.postMessage
+        postMessage: true,
+        // Dispatches all reveal.js events to the parent window through postMessage
+        postMessageEvents: false,
+        // Focuses body when page changes visibility to ensure keyboard shortcuts work
+        focusBodyOnPageVisibilityChange: true,
+        // Transition style
+        transition: 'none', // none/fade/slide/convex/concave/zoom
+        // Transition speed
+        transitionSpeed: 'default', // default/fast/slow
+        // Transition style for full page slide backgrounds
+        backgroundTransition: 'none', // none/fade/slide/convex/concave/zoom
+        // The maximum number of pages a single slide can expand onto when printing
+        // to PDF, unlimited by default
+        pdfMaxPagesPerSlide: Number.POSITIVE_INFINITY,
+        // Prints each fragment on a separate slide
+        pdfSeparateFragments: true,
+        // Offset used to reduce the height of content within exported PDF pages.
+        // This exists to account for environment differences based on how you
+        // print to PDF. CLI printing options, like phantomjs and wkpdf, can end
+        // on precisely the total height of the document whereas in-browser
+        // printing has to end one pixel before.
+        pdfPageHeightOffset: -1,
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+        // The display mode that will be used to show slides
+        display: 'block',
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000
+      });
+      // Override SPACE to play / pause the video
+      Reveal.addKeyBinding(
+        {
+          keyCode: 32,
+          key: 'SPACE',
+          description: 'Play / pause video'
+        },
+        () => {
+          var currentVideos = Reveal.getCurrentSlide().slideBackgroundContentElement.getElementsByTagName("video");
+          if (currentVideos.length > 0) {
+            if (currentVideos[0].paused == true) currentVideos[0].play();
+            else currentVideos[0].pause();
+          } else {
+            Reveal.next();
+          }
+        }
+      );
+    </script>
+  </body>
+</html>
