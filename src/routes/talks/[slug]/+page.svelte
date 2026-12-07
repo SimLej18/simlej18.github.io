@@ -6,7 +6,7 @@
 
 <svelte:head><title>{talk.title} — Simon Lejoly</title></svelte:head>
 
-<main class="mx-auto max-w-5xl px-16 py-16">
+<main class="mx-auto max-w-5xl px-6 py-12 md:px-16 md:py-16">
     <a href="/talks/" class="link link-hover font-mono text-sm">← All talks & posters</a>
     <header class="mt-8 mb-6">
         <div class="flex items-center gap-3 font-mono text-sm">

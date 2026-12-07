@@ -10,7 +10,7 @@
 
 <svelte:head><title>{p.title} — Simon Lejoly</title></svelte:head>
 
-<main class="mx-auto max-w-4xl px-16 py-16">
+<main class="mx-auto max-w-4xl px-6 py-12 md:px-16 md:py-16">
     <a href="/publications" class="link link-hover font-mono text-sm">← All publications</a>
     <header class="mt-8 mb-6">
         <h1 class="font-mono text-3xl font-bold text-accent-content">{p.title}</h1>

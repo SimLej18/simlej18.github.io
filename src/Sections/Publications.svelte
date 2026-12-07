@@ -8,10 +8,10 @@
 
 <div class="max-w-3xl">
     <SectionTitle {index} title="Publications" label="Most of what I've worked on or helped writing, spanning various fields of ML"/>
-    <ol class="space-y-6">
+    <ol class="space-y-4 md:space-y-6">
         {#each featured as publication (publication.slug)}
             <li><PublicationItem {publication}/></li>
         {/each}
     </ol>
-    <a href="/publications" class="link link-hover mt-10 inline-block font-mono text-sm">All publications →</a>
+    <a href="/publications" class="link link-hover mt-6 md:mt-10 inline-block font-mono text-sm">All publications →</a>
 </div>
